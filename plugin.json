@@ -1,0 +1,17 @@
+{
+  "name": "ads-linkedin-b2b-abm-leadgen",
+  "displayName": "Triển khai LinkedIn Ads B2B ABM nhắm cấp quản lý doanh nghiệp",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ads-linkedin-b2b-abm-leadgen",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Triển khai LinkedIn Ads B2B ABM nhắm cấp quản lý doanh nghiệp - Thiết kế chiến dịch LinkedIn Ads B2B theo mô hình Account-Based Marketing (ABM) nhắm | AI Skill Quảng cáo Tăng trưởng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ads-linkedin-b2b-abm-leadgen cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ads-linkedin-b2b-abm-leadgen"
+  ]
+}
